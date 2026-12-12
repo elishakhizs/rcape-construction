@@ -168,6 +168,111 @@
     </section>
 
 
+    {{-- SERVICE 04 --}}
+    <section class="service-detail-section">
+        <div class="service-detail-image" data-reveal>
+            <img
+                src="https://markpavers.co.za/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-26-at-18.40.54-1-768x1024.jpeg" alt="Professional paving installation"
+                alt="Professional paving installation"
+            >
+            <span class="service-number">04</span>
+        </div>
+
+        <div class="service-detail-content" data-reveal>
+            <span class="section-eyebrow">PAVING & OUTDOOR SPACES</span>
+
+            <h2>Professional <span>Paving</span></h2>
+
+            <p>
+                We provide quality paving solutions that enhance
+                the appearance, functionality and value of your property.
+                From driveways to outdoor walkways, we focus on neat
+                finishes and durable workmanship.
+            </p>
+
+            <ul class="service-features">
+                <li>Driveway paving and installation</li>
+                <li>Walkways and pathway paving</li>
+                <li>Outdoor paving and landscaping</li>
+                <li>Paving repairs and improvements</li>
+            </ul>
+
+            <a href="{{ route('contact') }}" class="text-link">
+                Discuss Your Paving Project <span>↗</span>
+            </a>
+        </div>
+    </section>
+
+    {{-- SERVICE 05 --}}
+    <section class="service-detail-section">
+        <div class="service-detail-image" data-reveal>
+            <img
+                src="https://dreamspaces.ca/wp-content/uploads/2026/08/installation5.webp " alt="Custom cupboard fitting installation"
+                alt="Modern fitted kitchen cupboards"
+            >
+            <span class="service-number">05</span>
+        </div>
+
+        <div class="service-detail-content" data-reveal>
+            <span class="section-eyebrow">INTERIOR DESIGN & FITTING</span>
+
+            <h2>Cupboard <span>Fitting</span></h2>
+
+            <p>
+                We offer practical and stylish cupboard fitting
+                solutions designed to maximise available space
+                while improving the appearance and functionality
+                of your interior spaces.
+            </p>
+
+            <ul class="service-features">
+                <li>Kitchen cupboard installation</li>
+                <li>Bedroom wardrobes and cupboards</li>
+                <li>Custom storage solutions</li>
+                <li>Cupboard repairs and adjustments</li>
+            </ul>
+
+            <a href="{{ route('contact') }}" class="text-link">
+                Discuss Your Cupboard Project <span>↗</span>
+            </a>
+        </div>
+    </section>
+
+    {{-- SERVICE 06 --}}
+    <section class="service-detail-section">
+        <div class="service-detail-image" data-reveal>
+            <img
+                src="https://nikoinstallations.wordpress.com/wp-content/uploads/2026/11/tile-fixing-installation.-mij-technical-services.jpg"
+                alt="Modern tiling and interior finishing"
+            >
+            <span class="service-number">06</span>
+        </div>
+
+        <div class="service-detail-content" data-reveal>
+            <span class="section-eyebrow">FLOORING & INTERIOR FINISHING</span>
+
+            <h2>Professional <span>Tiling</span></h2>
+
+            <p>
+                We deliver professional tiling services that
+                bring elegance and durability to residential
+                and commercial spaces. Our focus is on accurate
+                installation and clean, quality finishes.
+            </p>
+
+            <ul class="service-features">
+                <li>Floor tiling installation</li>
+                <li>Wall and bathroom tiling</li>
+                <li>Kitchen tiling and splashbacks</li>
+                <li>Tile replacement and repairs</li>
+            </ul>
+
+            <a href="{{ route('contact') }}" class="text-link">
+                Discuss Your Tiling Project <span>↗</span>
+            </a>
+        </div>
+    </section>
+
     {{-- WHY CHOOSE US --}}
     <section class="services-benefits section-padding">
         <div class="benefits-heading" data-reveal>
