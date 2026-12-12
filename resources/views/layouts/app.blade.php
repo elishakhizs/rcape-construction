@@ -48,7 +48,7 @@
 
     @stack('scripts')
 
-    <a href="https://wa.me/27821234567"
+    <a href="https://wa.me/27836604819"
     class="whatsapp-float"
     target="_blank"
     rel="noopener noreferrer"
