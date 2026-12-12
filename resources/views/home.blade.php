@@ -201,9 +201,7 @@
 
             <article class="service-card" data-reveal>
                 <div class="service-image">
-                    <img
-                        src="https://www.kbselectrical.co.za/wp-content/uploads/2026/04/Electric-Fence-COC-Inspection.webp"
-                        alt="Palisade fencing">
+                    <img src="{{ asset('images/wired.jpeg') }}" alt="Wired fencing installation">
                     <span class="service-number">01</span>
                 </div>
 
@@ -221,9 +219,7 @@
 
             <article class="service-card" data-reveal>
                 <div class="service-image">
-                    <img
-                        src="https://images.thdstatic.com/productImages/0e0aa4ef-4edc-43d6-bda9-c30668bed321/svn/black-powder-coat-peak-fence-hardware-2498-31_600.jpg"
-                        alt="Wooden and perimeter fencing">
+                    <img src="{{ asset('images/wooden.jpeg') }}" alt="Wooden fencing installation">
                     <span class="service-number">02</span>
                 </div>
 
@@ -241,9 +237,7 @@
 
             <article class="service-card" data-reveal>
                 <div class="service-image">
-                    <img
-                        src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=85"
-                        alt="Construction workers">
+                    <img src="{{ asset('images/iron.jpeg') }}" alt="Iron fencing installation">
                     <span class="service-number">03</span>
                 </div>
 
