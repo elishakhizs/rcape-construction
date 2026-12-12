@@ -8,7 +8,7 @@
     {{-- HERO --}}
     <section class="hero-section">
 
-        <div class="hero-background"></div>
+        <div class="hero-background"><img src="/images/wired.jpeg" alt="Construction and welding services"></div>
         <div class="hero-overlay"></div>
 
         <div class="hero-content" data-reveal>
@@ -247,6 +247,60 @@
                     <p data-reveal>
                         General Construction solutions to support
                         your property's development requirements.
+                    </p>
+                    <a href="{{ route('services') }}">Explore Service ↗</a>
+                </div>
+            </article>
+
+            <!-- PAVING -->
+            <article class="service-card" data-reveal>
+                <div class="service-image">
+                    <img src="https://markpavers.co.za/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-26-at-18.40.54-1-768x1024.jpeg" alt="Professional paving installation">
+                    <span class="service-number">04</span>
+                </div>
+
+                <div class="service-info">
+                    <span data-reveal>PAVING</span>
+                    <h3 data-reveal>Professional Paving</h3>
+                    <p data-reveal>
+                        Quality paving solutions for driveways, walkways
+                        and outdoor spaces, giving your property a clean finish.
+                    </p>
+                    <a href="{{ route('services') }}">Explore Service ↗</a>
+                </div>
+            </article>
+
+            <!-- CUPBOARD FITTING -->
+            <article class="service-card" data-reveal>
+                <div class="service-image">
+                    <img src="https://dreamspaces.ca/wp-content/uploads/2026/08/installation5.webp " alt="Custom cupboard fitting installation">
+                    <span class="service-number">05</span>
+                </div>
+
+                <div class="service-info">
+                    <span data-reveal>CUPBOARD FITTING</span>
+                    <h3 data-reveal>Custom Cupboard Fitting</h3>
+                    <p data-reveal>
+                        Stylish and practical cupboard installations
+                        designed to maximise space and improve your interiors.
+                    </p>
+                    <a href="{{ route('services') }}">Explore Service ↗</a>
+                </div>
+            </article>
+
+            <!-- TILING -->
+            <article class="service-card" data-reveal>
+                <div class="service-image">
+                    <img src="https://nikoinstallations.wordpress.com/wp-content/uploads/2026/11/tile-fixing-installation.-mij-technical-services.jpg">
+                    <span class="service-number">06</span>
+                </div>
+
+                <div class="service-info">
+                    <span data-reveal>TILING</span>
+                    <h3 data-reveal>Professional Tiling</h3>
+                    <p data-reveal>
+                        Expert floor and wall tiling services for kitchens,
+                        bathrooms and other residential or commercial spaces.
                     </p>
                     <a href="{{ route('services') }}">Explore Service ↗</a>
                 </div>
