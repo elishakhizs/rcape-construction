@@ -112,6 +112,12 @@
                 </div>
             @endif
 
+            @if (session('error'))
+                <div class="form-error-summary" role="alert">
+                    {{ session('error') }}
+                </div>
+            @endif
+
             @if ($errors->any())
                 <div class="form-error-summary" role="alert">
                     Please check the form and correct the highlighted fields.
@@ -128,6 +134,7 @@
                             type="text"
                             id="name"
                             name="name"
+                            maxlength="255"
                             value="{{ old('name') }}"
                             placeholder="Enter your full name"
                             required
@@ -143,6 +150,7 @@
                             type="email"
                             id="email"
                             name="email"
+                            maxlength="255"
                             value="{{ old('email') }}"
                             placeholder="Enter your email"
                             required
@@ -160,6 +168,7 @@
                             type="tel"
                             id="phone"
                             name="phone"
+                            maxlength="30"
                             value="{{ old('phone') }}"
                             placeholder="Enter your phone number"
                         >
@@ -173,25 +182,21 @@
                         <select id="service" name="service" required>
                             <option value="">Select a service</option>
 
-                            <option value="Palisade Fencing"
-                                {{ old('service') == 'Palisade Fencing' ? 'selected' : '' }}>
-                                Palisade Fencing
-                            </option>
-
-                            <option value="ClearVu and Mesh Fencing"
-                                {{ old('service') == 'ClearVu and Mesh Fencing' ? 'selected' : '' }}>
-                                ClearVu & Mesh Fencing
-                            </option>
-
-                            <option value="General Construction"
-                                {{ old('service') == 'General Construction' ? 'selected' : '' }}>
-                                General Construction
-                            </option>
-
-                            <option value="Other Enquiry"
-                                {{ old('service') == 'Other Enquiry' ? 'selected' : '' }}>
-                                Other Enquiry
-                            </option>
+                            @foreach ([
+                                'Wooden Fencing',
+                                'Palisade Fencing',
+                                'ClearVu and Mesh Fencing',
+                                'Welding',
+                                'General Construction',
+                                'Paving',
+                                'Cupboard Fitting',
+                                'Tiling',
+                                'Other Enquiry',
+                            ] as $service)
+                                <option value="{{ $service }}" {{ old('service') === $service ? 'selected' : '' }}>
+                                    {{ $service }}
+                                </option>
+                            @endforeach
                         </select>
                         @error('service')
                             <small class="field-error">{{ $message }}</small>
@@ -205,6 +210,7 @@
                         id="message"
                         name="message"
                         rows="6"
+                        maxlength="5000"
                         placeholder="Describe your project, location and requirements..."
                         required
                     >{{ old('message') }}</textarea>

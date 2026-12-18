@@ -242,8 +242,8 @@
                 </div>
 
                 <div class="service-info">
-                    <span data-reveal>WEILDING</span>
-                    <h3 data-reveal>General Weilding</h3>
+                    <span data-reveal>WELDING</span>
+                    <h3 data-reveal>General Welding</h3>
                     <p data-reveal>
                         General Construction solutions to support
                         your property's development requirements.
